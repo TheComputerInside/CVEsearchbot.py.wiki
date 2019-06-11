@@ -3,7 +3,7 @@ Welcome to the CVEsearchbot.py wiki!
 ## What it is
 A discord bot written in Python 3 for security researchers, hackers, and other people interested in vulnerabilities, internet-connected devices, and exploits.
 
-##What it isn't
+## What it isn't
 A hacking script, method, or a portal for illegal fuckery. 
 
 _**I do NOT condone hacking into systems you do not have permission to hack, and therefore will not take responsibility for any shit you get yourself into by using this toolkit for malicious purposes.**_
