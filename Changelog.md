@@ -66,7 +66,7 @@
 * ~help optimization overhaul
 * ~version command added
 
-## v0.13
+### v0.13
 
 * ~msbulletin command added
 * ~help command fixed
