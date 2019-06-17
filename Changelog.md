@@ -66,9 +66,16 @@
 * ~help optimization overhaul
 * ~version command added
 
-## v0.13 (current)
+## v0.13
 
 * ~msbulletin command added
 * ~help command fixed
 * ~feed has been condensed to two commands and can now serve more than 3 CVE entries, depending on discord character limits.
 
+## v0.13.1 (current)
+
+* added tooltips.txt to clean up code
+* change (TM) in ~docs to proper unicode
+* suddenly, everything is a dictionary
+* started variable cleanup
+* added more self-aware comments since they're true (long night)
