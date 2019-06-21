@@ -68,3 +68,7 @@ Parameters returned: title(str), source(str), file(str)
 Usage: ~msbulletin CVE-YYYY-######
 
 _Gets the Microsoft Security Bulletin for a specific vulnerability, if any_
+
+## ~emergfixes
+
+_redirects to the [fixes and news page](https://github.com/TheComputerInside/CVEsearchbot.py/wiki/Fixes-and-news%3F)_. This was added as a result of some issues with a particular API that caused the script to crash and restart (somehow). 
