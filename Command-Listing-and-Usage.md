@@ -65,6 +65,6 @@ Parameters returned: title(str), source(str), file(str)
 
 ## ~msbulletin
 
-Usage: ~msbulletin CVE-YYYY=-######
+Usage: ~msbulletin CVE-YYYY-######
 
 _Gets the Microsoft Security Bulletin for a specific vulnerability, if any_
