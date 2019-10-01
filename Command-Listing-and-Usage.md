@@ -10,8 +10,8 @@ Usage: ~metasploit CVE-YYYY-#
 
 _Searches for a metasploit module for a specific vulnerability, if any._
 
-## ~shodan-search
-Usage: ~shodan-search filter:”param”...
+## ~shodan
+Usage: ~shodan filter:”param”...
 _Searches for the top result based on filters given. If the entry in question has a screenshot, it will be sent as well._
 
 Parameters returned: 
