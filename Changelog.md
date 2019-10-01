@@ -72,10 +72,28 @@
 * ~help command fixed
 * ~feed has been condensed to two commands and can now serve more than 3 CVE entries, depending on discord character limits.
 
-## v0.13.1 (current)
+### v0.13.1 (stable)
 
 * added tooltips.txt to clean up code
 * change (TM) in ~docs to proper unicode
 * suddenly, everything is a dictionary
 * started variable cleanup
 * added more self-aware comments since they're true (long night)
+
+
+## v0.20 (pre-release, current)
+
+* ~feed and ~emergfixes have been totally removed
+* ~shodan-search is now ~shodan
+* Fixed ~help returning 'none' when no command was specified
+* Since feedreader is no longer required, it has been removed
+from the dependency list. 
+* Unused Library Cleanup
+* Comment Cleanup
+* tooltips.txt modified for ~help changes and command removals.
+
+As v0.20 is currently in pre-release, v0.13.1 can still be
+considered a [current] release until v0.20 is [stable]. 
+
+Other than feedreader being removed, no dependencies have been
+changed.  
