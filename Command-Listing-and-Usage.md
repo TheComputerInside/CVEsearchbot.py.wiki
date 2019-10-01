@@ -1,15 +1,5 @@
 # Command Listing and Usage tooltips
 
-
-## ~feed
-Usage: ~feed, ~feed2
-
-_Gets some of the newest vulnerabilities. 3-4 vulns in each command thanks to character limits in discord._
-
-Output example:
-<I need to upload some images. soz :(>
-
-
 ## ~cvesearch
 Usage: ~cvesearch CVE-YYYY-#####
 
@@ -69,6 +59,3 @@ Usage: ~msbulletin CVE-YYYY-######
 
 _Gets the Microsoft Security Bulletin for a specific vulnerability, if any_
 
-## ~emergfixes
-
-_redirects to the [fixes and news page](https://github.com/TheComputerInside/CVEsearchbot.py/wiki/Fixes-and-news%3F)_. This was added as a result of some issues with a particular API that caused the script to crash and restart (somehow). 
