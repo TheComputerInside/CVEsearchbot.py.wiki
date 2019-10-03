@@ -9,7 +9,6 @@ A hacking script, method, or a portal for illegal fuckery.
 _**I do NOT condone hacking into systems you do not have permission to hack, and therefore will not take responsibility for any shit you get yourself into by using this toolkit for malicious purposes.**_
 
 ## What it does
-* Gets the 8 most recent CVEs from a feed
 * Searches for a specific CVE with standard CVE-year-int convention
 * Finds metasploit modules for a specific CVE with standard CVE convention
 * Searches the top result using Shodan’s filters (see ‘Shodan common filters’). If there’s a screenshot, it’ll send it.
