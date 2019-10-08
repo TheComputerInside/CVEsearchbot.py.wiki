@@ -11,7 +11,7 @@ _**I do NOT condone hacking into systems you do not have permission to hack, and
 ## What it does
 * Searches for a specific CVE with standard CVE-year-int convention
 * Finds metasploit modules for a specific CVE with standard CVE convention
-* Searches the top result using Shodan’s filters (see ‘Shodan common filters’). If there’s a screenshot, it’ll send it.
+* Searches the top result using Shodan’s filters (see ‘[Shodan: Common Filters](https://github.com/TheComputerInside/CVEsearchbot.py/wiki/Shodan:-Common-Filters)’). If there’s a screenshot, it’ll send it.
 
 
 ## What it's useful for
